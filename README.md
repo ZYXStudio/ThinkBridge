@@ -6,7 +6,7 @@ ThinkBridge 是一款面向学生的 AI 私人导师原型，探索共同推理�
 
 ThinkBridge explores AI-assisted learning that moves beyond answer generation: diagnose, guide, remove assistance, and record independent transfer.
 
-[CRP 公开设计说明](docs/CRP_DESIGN.md) · [59秒真实功能演示](https://github.com/zhangyixuan1122/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) · [张译轩 / Zhang Yixuan](https://github.com/zhangyixuan1122) · [个人官网](https://zhangyixuan.xyz)
+[CRP 公开设计说明](docs/CRP_DESIGN.md) · [59秒真实功能演示](https://github.com/ZYXStudio/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) · [张译轩 / Zhang Yixuan](https://github.com/ZYXStudio) · [个人官网](https://zhangyixuan.xyz)
 
 ## 研究问题与场景
 
@@ -33,6 +33,6 @@ ThinkBridge explores AI-assisted learning that moves beyond answer generation: d
 
 本仓库用于记录 ThinkBridge 参赛进度、公开设计说明和后续验收计划，并非完整开源代码、生产版本或在线服务。暂不包含私有源码、API 密钥或学生数据。
 
-更多科研与项目经历：[Innovation Portfolio](https://github.com/zhangyixuan1122/innovation-portfolio)。
+更多科研与项目经历：[Innovation Portfolio](https://github.com/ZYXStudio/innovation-portfolio)。
 
 Hackbridge × neXus AI Hackathon 2027 · ThinkBridge Team
