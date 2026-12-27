@@ -6,7 +6,7 @@ ThinkBridge 是一款面向学生的 AI 私人导师原型，探索共同推理�
 
 ThinkBridge explores AI-assisted learning that moves beyond answer generation: diagnose, guide, remove assistance, and record independent transfer.
 
-[CRP 公开设计说明](docs/CRP_DESIGN.md) · [59秒真实功能演示](https://github.com/ZYXStudio/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) · [张译轩 / Zhang Yixuan](https://github.com/ZYXStudio) · [个人官网](https://zhangyixuan.xyz)
+[CRP 公开设计说明](docs/CRP_DESIGN.md) · [公开核验指南 / Validation](docs/VALIDATION_GUIDE.md) · [研发日志 / Changelog](CHANGELOG.md) · [59秒真实功能演示](https://github.com/ZYXStudio/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) · [张译轩 / Zhang Yixuan](https://github.com/ZYXStudio) · [个人官网](https://zhangyixuan.xyz)
 
 ## 研究问题与场景
 
@@ -15,11 +15,12 @@ ThinkBridge explores AI-assisted learning that moves beyond answer generation: d
 - **首个验证单元**：高中物理静电场。
 - **教学原则**：先尝试、再启发，最后撤去帮助，用未见题检验独立迁移。
 
-## 研发进度（2026-12-26）
+## 研发进度（2026-12-27）
 
 - 59秒本地访客模式录屏已经提交 Hackbridge × neXus 检查点2，仍待审核；该录屏对应23项单元测试及2项浏览器功能测试。
 - 12月24日更新的本地候选版使用 Next.js、TypeScript，包含34道独立检测题，33项单元测试及29项浏览器测试通过，其中6项为模拟语音测试；导师采用按住说话的交互。
 - 12月26日补充 [CRP 公开设计、提示示例与录屏证据](docs/CRP_DESIGN.md)。
+- 12月27日，独立本地源码候选补强导师提示质量（五类问题，新增13项回归测试），46项单元测试全部通过；尚未合入完整运行版，不代表真实模型输出质量。
 - 真实模型调用、真实麦克风效果、图像识别、跨设备同步及真实教学效果仍待验证。
 
 ## 验收方向
@@ -28,6 +29,10 @@ ThinkBridge explores AI-assisted learning that moves beyond answer generation: d
 2. 在无 AI 提示情况下尝试一道未见变式题。
 3. 独立首答、辅助后作答与复测分别记录。
 4. 后续使用合规自愿的对照试测与延迟复测评估学习效果；当前尚未产生真实学生实验结果。
+
+## 如何核验 / How to review
+
+无需安装应用或配置 API：先查看 [公开验证指南](docs/VALIDATION_GUIDE.md)，按清单对照演示录像与 CRP 设计；也可用自编、无隐私的例题提出可复查的设计反馈。当前公开仓库不含可执行应用，完整应用测试不能在这里复跑。真实成果与待验证事项见 [研发日志](CHANGELOG.md)。
 
 ## 关于这个仓库
 
