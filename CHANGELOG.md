@@ -2,6 +2,13 @@
 
 This log records verified project milestones. Dates refer to the work described, not public software release tags. The complete application source is not distributed in this repository.
 
+## 2026-12-30 — Local candidate integration / 独立候选联调
+
+- Checkpoint 2 passed; checkpoint 3 was unlocked and is in progress. This is a competition milestone, not a product release or evaluation of teaching effectiveness.
+- Integrated the tutor-hint quality patch into a separate complete local V2 candidate, preserving the original project. All 137 unit tests and 71 browser tests using simulated services passed; type checking, lint and production build also passed. Integration into the official team version and release remain unconfirmed.
+- Recorded a continuous 2m22s local UI walkthrough on a synthetic printed question: on-device OCR, question confirmation, guided reasoning, independently attempted new problem, review and a follow-up retest plan. No real learner data or live model calls were used. The new recording remains private and has not been submitted.
+- [Original workflow diagram](docs/assets/crp-learning-flow.svg) distinguishes the local functional evidence from real-model and learning-outcome validation still pending.
+
 ## 2026-12-27 — Tutor hint quality / 导师提示质量
 
 - The team project remains at checkpoint 2, awaiting review.
@@ -24,7 +31,7 @@ This log records verified project milestones. Dates refer to the work described,
 ## Pending validation
 
 - Real model diagnosis and guided practice; real microphone; image recognition and synchronization.
-- Full 2–3 minute functional demonstration.
+- Public link / submission of the complete functional demonstration, plus authorized real-model validation.
 - Voluntary, appropriately approved evaluation of independent problem solving and delayed transfer with genuine evidence.
 
 For the scope of evidence and how to review it, see the [public validation guide](docs/VALIDATION_GUIDE.md).
