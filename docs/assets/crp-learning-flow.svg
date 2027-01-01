@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">ThinkBridge independent learning flow</title>
+<desc id="desc">Four stages: confirm an input question, guided CRP reasoning, independent new problem, review and plan a later retest. The diagram represents a verified local prototype workflow, not real student outcomes.</desc>
+<rect width="1200" height="760" rx="28" fill="#102233"/>
+<g stroke="#27465a" stroke-width="1" opacity=".65"><path d="M40 150H1160M40 350H1160M40 550H1160M310 150V550M600 150V550M890 150V550"/></g>
+<g font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+<text x="52" y="72" fill="#7be4d0" font-size="23" font-weight="700" letter-spacing="2">THINKBRIDGE / CRP</text>
+<text x="52" y="126" fill="#f2f8fb" font-size="42" font-weight="700">从拍题到独立迁移</text>
+<text x="1148" y="72" fill="#99b5c7" font-size="22" text-anchor="end">LOCAL PROTOTYPE · 2026-12-30</text>
+<rect x="52" y="178" width="516" height="140" rx="18" fill="#1a374a" stroke="#577b91" stroke-width="2"/>
+<rect x="632" y="178" width="516" height="140" rx="18" fill="#1a374a" stroke="#577b91" stroke-width="2"/>
+<rect x="52" y="384" width="516" height="140" rx="18" fill="#1a374a" stroke="#577b91" stroke-width="2"/>
+<rect x="632" y="384" width="516" height="140" rx="18" fill="#193d40" stroke="#72d9c8" stroke-width="3"/>
+<g font-size="25" font-weight="700" fill="#7be4d0"><text x="75" y="216">01 / CONFIRM</text><text x="655" y="216">02 / GUIDE</text><text x="75" y="422">04 / REVIEW</text><text x="655" y="422">03 / INDEPENDENT</text></g>
+<g font-size="31" font-weight="700" fill="#f2f8fb"><text x="75" y="260">拍题 · 核对题目</text><text x="655" y="260">诊断 · 分步带练</text><text x="75" y="468">复盘 · 制定复测计划</text><text x="655" y="468">撤去帮助 · 新题独立作答</text></g>
+<g font-size="22" fill="#b8ceda"><text x="75" y="292">合成印刷样题，本地 OCR</text><text x="655" y="292">按提示层级推进思路</text><text x="75" y="500">区分首答与后续尝试</text><text x="655" y="500">记录独立首答，不替代解题</text></g>
+<g stroke="#7be4d0" fill="#7be4d0" stroke-width="4" stroke-linecap="round"><path d="M579 248H619" fill="none"/><path d="M619 248l-13 -8v16z"/><path d="M890 330v42" fill="none"/><path d="M890 372l-8 -13h16z"/><path d="M620 454H580" fill="none"/><path d="M580 454l13 -8v16z"/></g>
+<rect x="52" y="568" width="1096" height="130" rx="18" fill="#152e40" stroke="#52758a" stroke-width="2"/>
+<text x="78" y="603" fill="#7be4d0" font-size="23" font-weight="700">证据边界 / EVIDENCE SCOPE</text>
+<text x="78" y="643" fill="#f0f7fb" font-size="26" font-weight="700">137 单元测试 + 71 模拟服务浏览器测试通过</text>
+<text x="78" y="676" fill="#b8ceda" font-size="22">本地候选版；真实模型、真实学生学习成效仍待验证。</text>
+<text x="52" y="731" fill="#8ca9ba" font-size="19">原创流程示意 · 非实机截图 / ORIGINAL WORKFLOW DIAGRAM</text>
+<text x="1148" y="731" fill="#8ca9ba" font-size="19" text-anchor="end">ZYXStudio</text>
+</g></svg>
